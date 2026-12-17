@@ -1,0 +1,11 @@
+.venv/
+venv/
+env/
+spotter/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+data/
+
+freight-rate-ml-assessment-1-.pdf
